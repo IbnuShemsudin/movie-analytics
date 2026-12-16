@@ -1,0 +1,45 @@
+{
+  "generated_at_utc": "2026-12-16 20:17:41 UTC",
+  "bronze_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\bronze",
+  "silver_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\silver",
+  "quarantine_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\quarantine",
+  "tables": {
+    "movies": {
+      "raw_rows": 62423,
+      "invalid_rows_dropped": 0,
+      "duplicate_rows_removed": 0,
+      "clean_rows": 62423,
+      "movies_without_genres": 5062,
+      "movies_without_release_year": 412
+    },
+    "links": {
+      "raw_rows": 62423,
+      "clean_rows": 62423,
+      "rows_dropped_or_deduped": 0,
+      "missing_tmdb_id_preserved": 107
+    },
+    "genome_tags": {
+      "raw_rows": 1128,
+      "clean_rows": 1128,
+      "rows_dropped": 0
+    },
+    "tags": {
+      "raw_rows": 1093360,
+      "quarantined_rows": 17,
+      "duplicate_rows_removed": 0,
+      "clean_rows": 1093343
+    },
+    "ratings": {
+      "raw_rows": 25000095,
+      "invalid_rows_quarantined": 0,
+      "clean_rows": 25000095,
+      "duplicate_user_movie_removed": 0
+    },
+    "genome_scores": {
+      "raw_rows": 15584448,
+      "clean_rows": 15584448,
+      "invalid_or_duplicate_removed": 0
+    }
+  },
+  "total_elapsed_seconds": 535.76
+}

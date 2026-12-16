@@ -1,0 +1,236 @@
+[
+  {
+    "file": "movies.csv",
+    "size_mb": 2.9,
+    "rows": 62423,
+    "columns": [
+      "movieId",
+      "title",
+      "genres"
+    ],
+    "dtypes": {
+      "movieId": "int64",
+      "title": "str",
+      "genres": "str"
+    },
+    "missing_values": {
+      "movieId": 0,
+      "title": 0,
+      "genres": 0
+    },
+    "total_missing": 0,
+    "sample_rows": [
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+      },
+      {
+        "movieId": 2,
+        "title": "Jumanji (1995)",
+        "genres": "Adventure|Children|Fantasy"
+      },
+      {
+        "movieId": 3,
+        "title": "Grumpier Old Men (1995)",
+        "genres": "Comedy|Romance"
+      }
+    ]
+  },
+  {
+    "file": "ratings.csv",
+    "size_mb": 646.84,
+    "rows": 25000095,
+    "columns": [
+      "userId",
+      "movieId",
+      "rating",
+      "timestamp"
+    ],
+    "dtypes": {
+      "userId": "int64",
+      "movieId": "int64",
+      "rating": "float64",
+      "timestamp": "int64"
+    },
+    "missing_values": {
+      "userId": 0,
+      "movieId": 0,
+      "rating": 0,
+      "timestamp": 0
+    },
+    "total_missing": 0,
+    "sample_rows": [
+      {
+        "userId": 1,
+        "movieId": 296,
+        "rating": 5.0,
+        "timestamp": 1147880044
+      },
+      {
+        "userId": 1,
+        "movieId": 306,
+        "rating": 3.5,
+        "timestamp": 1147868817
+      },
+      {
+        "userId": 1,
+        "movieId": 307,
+        "rating": 5.0,
+        "timestamp": 1147868828
+      }
+    ]
+  },
+  {
+    "file": "tags.csv",
+    "size_mb": 37.01,
+    "rows": 1093360,
+    "columns": [
+      "userId",
+      "movieId",
+      "tag",
+      "timestamp"
+    ],
+    "dtypes": {
+      "userId": "int64",
+      "movieId": "int64",
+      "tag": "str",
+      "timestamp": "int64"
+    },
+    "missing_values": {
+      "userId": 0,
+      "movieId": 0,
+      "tag": 16,
+      "timestamp": 0
+    },
+    "total_missing": 16,
+    "sample_rows": [
+      {
+        "userId": 3,
+        "movieId": 260,
+        "tag": "classic",
+        "timestamp": 1439472355
+      },
+      {
+        "userId": 3,
+        "movieId": 260,
+        "tag": "sci-fi",
+        "timestamp": 1439472256
+      },
+      {
+        "userId": 4,
+        "movieId": 1732,
+        "tag": "dark comedy",
+        "timestamp": 1573943598
+      }
+    ]
+  },
+  {
+    "file": "links.csv",
+    "size_mb": 1.31,
+    "rows": 62423,
+    "columns": [
+      "movieId",
+      "imdbId",
+      "tmdbId"
+    ],
+    "dtypes": {
+      "movieId": "int64",
+      "imdbId": "int64",
+      "tmdbId": "float64"
+    },
+    "missing_values": {
+      "movieId": 0,
+      "imdbId": 0,
+      "tmdbId": 107
+    },
+    "total_missing": 107,
+    "sample_rows": [
+      {
+        "movieId": 1,
+        "imdbId": 114709,
+        "tmdbId": 862.0
+      },
+      {
+        "movieId": 2,
+        "imdbId": 113497,
+        "tmdbId": 8844.0
+      },
+      {
+        "movieId": 3,
+        "imdbId": 113228,
+        "tmdbId": 15602.0
+      }
+    ]
+  },
+  {
+    "file": "genome-scores.csv",
+    "size_mb": 415.0,
+    "rows": 15584448,
+    "columns": [
+      "movieId",
+      "tagId",
+      "relevance"
+    ],
+    "dtypes": {
+      "movieId": "int64",
+      "tagId": "int64",
+      "relevance": "float64"
+    },
+    "missing_values": {
+      "movieId": 0,
+      "tagId": 0,
+      "relevance": 0
+    },
+    "total_missing": 0,
+    "sample_rows": [
+      {
+        "movieId": 1,
+        "tagId": 1,
+        "relevance": 0.028749999999999998
+      },
+      {
+        "movieId": 1,
+        "tagId": 2,
+        "relevance": 0.023749999999999993
+      },
+      {
+        "movieId": 1,
+        "tagId": 3,
+        "relevance": 0.0625
+      }
+    ]
+  },
+  {
+    "file": "genome-tags.csv",
+    "size_mb": 0.02,
+    "rows": 1128,
+    "columns": [
+      "tagId",
+      "tag"
+    ],
+    "dtypes": {
+      "tagId": "int64",
+      "tag": "str"
+    },
+    "missing_values": {
+      "tagId": 0,
+      "tag": 0
+    },
+    "total_missing": 0,
+    "sample_rows": [
+      {
+        "tagId": 1,
+        "tag": "007"
+      },
+      {
+        "tagId": 2,
+        "tag": "007 (series)"
+      },
+      {
+        "tagId": 3,
+        "tag": "18th century"
+      }
+    ]
+  }
+]

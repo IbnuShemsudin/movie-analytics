@@ -1,0 +1,93 @@
+{
+  "generated_at_utc": "2026-12-16 20:12:51 UTC",
+  "raw_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\raw\\movielens",
+  "bronze_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\bronze",
+  "total_elapsed_seconds": 244.69,
+  "tables": [
+    {
+      "table": "movies",
+      "source_csv": "movies.csv",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\bronze\\movies",
+      "rows_persisted": 62423,
+      "parquet_files": 1,
+      "parquet_size_mb": 1.53,
+      "elapsed_seconds": 15.52,
+      "columns": [
+        "movieId",
+        "title",
+        "genres"
+      ]
+    },
+    {
+      "table": "ratings",
+      "source_csv": "ratings.csv",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\bronze\\ratings",
+      "rows_persisted": 25000095,
+      "parquet_files": 8,
+      "parquet_size_mb": 256.81,
+      "elapsed_seconds": 127.49,
+      "columns": [
+        "userId",
+        "movieId",
+        "rating",
+        "timestamp"
+      ]
+    },
+    {
+      "table": "tags",
+      "source_csv": "tags.csv",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\bronze\\tags",
+      "rows_persisted": 1093360,
+      "parquet_files": 2,
+      "parquet_size_mb": 8.87,
+      "elapsed_seconds": 3.12,
+      "columns": [
+        "userId",
+        "movieId",
+        "tag",
+        "timestamp"
+      ]
+    },
+    {
+      "table": "links",
+      "source_csv": "links.csv",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\bronze\\links",
+      "rows_persisted": 62423,
+      "parquet_files": 1,
+      "parquet_size_mb": 0.86,
+      "elapsed_seconds": 1.48,
+      "columns": [
+        "movieId",
+        "imdbId",
+        "tmdbId"
+      ]
+    },
+    {
+      "table": "genome_scores",
+      "source_csv": "genome-scores.csv",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\bronze\\genome_scores",
+      "rows_persisted": 15584448,
+      "parquet_files": 4,
+      "parquet_size_mb": 68.39,
+      "elapsed_seconds": 48.85,
+      "columns": [
+        "movieId",
+        "tagId",
+        "relevance"
+      ]
+    },
+    {
+      "table": "genome_tags",
+      "source_csv": "genome-tags.csv",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\bronze\\genome_tags",
+      "rows_persisted": 1128,
+      "parquet_files": 1,
+      "parquet_size_mb": 0.02,
+      "elapsed_seconds": 0.54,
+      "columns": [
+        "tagId",
+        "tag"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "generated_at_utc": "2026-12-16 20:41:26 UTC",
+  "silver_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\processed\\silver",
+  "analytical_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\analytical",
+  "tmdb_enrichment_loaded": false,
+  "tmdb_enriched_movies": 0,
+  "total_elapsed_seconds": 668.53,
+  "tables": [
+    {
+      "table": "dim_movies",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\analytical\\dim_movies",
+      "rows": 62423,
+      "parquet_files": 1,
+      "parquet_size_mb": 5.0,
+      "elapsed_seconds": 25.49,
+      "columns": [
+        "movieId",
+        "title",
+        "clean_title",
+        "release_year",
+        "genres_raw",
+        "genres_array",
+        "genre_count",
+        "has_genres",
+        "imdbId",
+        "tmdbId",
+        "has_tmdb_id",
+        "imdb_url",
+        "tmdb_url",
+        "tmdb_title",
+        "tmdb_original_language",
+        "tmdb_release_date",
+        "tmdb_runtime",
+        "tmdb_popularity",
+        "tmdb_vote_average",
+        "tmdb_vote_count",
+        "tmdb_status",
+        "tmdb_overview",
+        "tmdb_production_companies",
+        "rating_count",
+        "avg_rating",
+        "min_rating",
+        "max_rating",
+        "rating_stddev",
+        "first_rating_date",
+        "last_rating_date",
+        "tag_count",
+        "distinct_taggers",
+        "has_tmdb_metadata"
+      ]
+    },
+    {
+      "table": "dim_users",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\analytical\\dim_users",
+      "rows": 162541,
+      "parquet_files": 1,
+      "parquet_size_mb": 2.46,
+      "elapsed_seconds": 12.5,
+      "columns": [
+        "userId",
+        "rating_count",
+        "avg_rating",
+        "rating_stddev",
+        "min_rating",
+        "max_rating",
+        "first_rating_date",
+        "last_rating_date",
+        "active_rating_days",
+        "tag_count"
+      ]
+    },
+    {
+      "table": "bridge_movie_genres",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\analytical\\bridge_movie_genres",
+      "rows": 112307,
+      "parquet_files": 1,
+      "parquet_size_mb": 0.6,
+      "elapsed_seconds": 1.25,
+      "columns": [
+        "movieId",
+        "release_year",
+        "genre"
+      ]
+    },
+    {
+      "table": "agg_genre_yearly_trends",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\analytical\\agg_genre_yearly_trends",
+      "rows": 469,
+      "parquet_files": 1,
+      "parquet_size_mb": 0.01,
+      "elapsed_seconds": 255.17,
+      "columns": [
+        "genre",
+        "rating_year",
+        "rating_count",
+        "avg_rating",
+        "distinct_movies",
+        "distinct_users"
+      ]
+    },
+    {
+      "table": "fact_tags",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\analytical\\fact_tags",
+      "rows": 1093343,
+      "parquet_files": 2,
+      "parquet_size_mb": 23.9,
+      "elapsed_seconds": 17.49,
+      "columns": [
+        "userId",
+        "movieId",
+        "tag_clean",
+        "tag_normalized",
+        "timestamp",
+        "tag_timestamp",
+        "tag_date",
+        "tag_year"
+      ]
+    },
+    {
+      "table": "fact_ratings",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\analytical\\fact_ratings",
+      "rows": 25000095,
+      "parquet_files": 8,
+      "parquet_size_mb": 621.73,
+      "elapsed_seconds": 217.33,
+      "columns": [
+        "userId",
+        "movieId",
+        "rating",
+        "timestamp",
+        "rating_timestamp",
+        "rating_date",
+        "rating_year",
+        "rating_month"
+      ]
+    },
+    {
+      "table": "fact_genome_scores",
+      "output_dir": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\analytical\\fact_genome_scores",
+      "rows": 15584448,
+      "parquet_files": 4,
+      "parquet_size_mb": 111.28,
+      "elapsed_seconds": 83.91,
+      "columns": [
+        "movieId",
+        "tagId",
+        "tag_clean",
+        "tag_normalized",
+        "relevance"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Python virtual environments & cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment variables & secrets (NEVER commit real API keys)
+.env
+.env.local
+
+# Raw, processed, and analytical data (too large for GitHub)
+data/raw/
+data/processed/
+data/analytical/
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+
+# Keep directory placeholders if added later
+!data/**/.gitkeep
+
+# Spark & Hadoop local artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Logs & OS files
+logs/
+*.log
+.DS_Store
+Thumbs.db

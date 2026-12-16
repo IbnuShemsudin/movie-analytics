@@ -1,0 +1,373 @@
+{
+  "generated_at_utc": "2026-12-16 20:05:50 UTC",
+  "tables": [
+    {
+      "file": "movies.csv",
+      "size_mb": 2.9,
+      "rows": 62423,
+      "num_columns": 3,
+      "schema": [
+        {
+          "column": "movieId",
+          "type": "int"
+        },
+        {
+          "column": "title",
+          "type": "string"
+        },
+        {
+          "column": "genres",
+          "type": "string"
+        }
+      ],
+      "missing_or_blank_values": {
+        "movieId": 0,
+        "title": 0,
+        "genres": 0
+      },
+      "total_missing_or_blank": 0,
+      "exact_duplicate_rows": 0,
+      "key_columns": [
+        "movieId"
+      ],
+      "key_duplicate_rows": 0
+    },
+    {
+      "file": "ratings.csv",
+      "size_mb": 646.84,
+      "rows": 25000095,
+      "num_columns": 4,
+      "schema": [
+        {
+          "column": "userId",
+          "type": "int"
+        },
+        {
+          "column": "movieId",
+          "type": "int"
+        },
+        {
+          "column": "rating",
+          "type": "double"
+        },
+        {
+          "column": "timestamp",
+          "type": "bigint"
+        }
+      ],
+      "missing_or_blank_values": {
+        "userId": 0,
+        "movieId": 0,
+        "rating": 0,
+        "timestamp": 0
+      },
+      "total_missing_or_blank": 0,
+      "exact_duplicate_rows": 0,
+      "key_columns": [
+        "userId",
+        "movieId"
+      ],
+      "key_duplicate_rows": 0
+    },
+    {
+      "file": "tags.csv",
+      "size_mb": 37.01,
+      "rows": 1093360,
+      "num_columns": 4,
+      "schema": [
+        {
+          "column": "userId",
+          "type": "int"
+        },
+        {
+          "column": "movieId",
+          "type": "int"
+        },
+        {
+          "column": "tag",
+          "type": "string"
+        },
+        {
+          "column": "timestamp",
+          "type": "bigint"
+        }
+      ],
+      "missing_or_blank_values": {
+        "userId": 0,
+        "movieId": 0,
+        "tag": 0,
+        "timestamp": 0
+      },
+      "total_missing_or_blank": 0,
+      "exact_duplicate_rows": 0,
+      "key_columns": [
+        "userId",
+        "movieId",
+        "tag",
+        "timestamp"
+      ],
+      "key_duplicate_rows": 0
+    },
+    {
+      "file": "links.csv",
+      "size_mb": 1.31,
+      "rows": 62423,
+      "num_columns": 3,
+      "schema": [
+        {
+          "column": "movieId",
+          "type": "int"
+        },
+        {
+          "column": "imdbId",
+          "type": "string"
+        },
+        {
+          "column": "tmdbId",
+          "type": "int"
+        }
+      ],
+      "missing_or_blank_values": {
+        "movieId": 0,
+        "imdbId": 0,
+        "tmdbId": 107
+      },
+      "total_missing_or_blank": 107,
+      "exact_duplicate_rows": 0,
+      "key_columns": [
+        "movieId"
+      ],
+      "key_duplicate_rows": 0
+    },
+    {
+      "file": "genome-scores.csv",
+      "size_mb": 415.0,
+      "rows": 15584448,
+      "num_columns": 3,
+      "schema": [
+        {
+          "column": "movieId",
+          "type": "int"
+        },
+        {
+          "column": "tagId",
+          "type": "int"
+        },
+        {
+          "column": "relevance",
+          "type": "double"
+        }
+      ],
+      "missing_or_blank_values": {
+        "movieId": 0,
+        "tagId": 0,
+        "relevance": 0
+      },
+      "total_missing_or_blank": 0,
+      "exact_duplicate_rows": 0,
+      "key_columns": [
+        "movieId",
+        "tagId"
+      ],
+      "key_duplicate_rows": 0
+    },
+    {
+      "file": "genome-tags.csv",
+      "size_mb": 0.02,
+      "rows": 1128,
+      "num_columns": 2,
+      "schema": [
+        {
+          "column": "tagId",
+          "type": "int"
+        },
+        {
+          "column": "tag",
+          "type": "string"
+        }
+      ],
+      "missing_or_blank_values": {
+        "tagId": 0,
+        "tag": 0
+      },
+      "total_missing_or_blank": 0,
+      "exact_duplicate_rows": 0,
+      "key_columns": [
+        "tagId"
+      ],
+      "key_duplicate_rows": 0
+    }
+  ],
+  "entity_coverage": {
+    "unique_rating_users": 162541,
+    "unique_tag_users": 14592,
+    "unique_movies_catalog": 62423,
+    "unique_rated_movies": 59047,
+    "unique_tagged_movies": 45251,
+    "unique_genome_movies": 13816
+  },
+  "rating_summary": {
+    "min": 0.5,
+    "max": 5.0,
+    "mean": 3.533854451353085,
+    "stddev": 1.0607439611423535
+  },
+  "rating_distribution": [
+    {
+      "rating": 0.5,
+      "count": 393068,
+      "pct": 1.57
+    },
+    {
+      "rating": 1.0,
+      "count": 776815,
+      "pct": 3.11
+    },
+    {
+      "rating": 1.5,
+      "count": 399490,
+      "pct": 1.6
+    },
+    {
+      "rating": 2.0,
+      "count": 1640868,
+      "pct": 6.56
+    },
+    {
+      "rating": 2.5,
+      "count": 1262797,
+      "pct": 5.05
+    },
+    {
+      "rating": 3.0,
+      "count": 4896928,
+      "pct": 19.59
+    },
+    {
+      "rating": 3.5,
+      "count": 3177318,
+      "pct": 12.71
+    },
+    {
+      "rating": 4.0,
+      "count": 6639798,
+      "pct": 26.56
+    },
+    {
+      "rating": 4.5,
+      "count": 2200539,
+      "pct": 8.8
+    },
+    {
+      "rating": 5.0,
+      "count": 3612474,
+      "pct": 14.45
+    }
+  ],
+  "genre_distribution": [
+    {
+      "genre": "Drama",
+      "count": 25606
+    },
+    {
+      "genre": "Comedy",
+      "count": 16870
+    },
+    {
+      "genre": "Thriller",
+      "count": 8654
+    },
+    {
+      "genre": "Romance",
+      "count": 7719
+    },
+    {
+      "genre": "Action",
+      "count": 7348
+    },
+    {
+      "genre": "Horror",
+      "count": 5989
+    },
+    {
+      "genre": "Documentary",
+      "count": 5605
+    },
+    {
+      "genre": "Crime",
+      "count": 5319
+    },
+    {
+      "genre": "(no genres listed)",
+      "count": 5062
+    },
+    {
+      "genre": "Adventure",
+      "count": 4145
+    },
+    {
+      "genre": "Sci-Fi",
+      "count": 3595
+    },
+    {
+      "genre": "Children",
+      "count": 2935
+    },
+    {
+      "genre": "Animation",
+      "count": 2929
+    },
+    {
+      "genre": "Mystery",
+      "count": 2925
+    },
+    {
+      "genre": "Fantasy",
+      "count": 2731
+    },
+    {
+      "genre": "War",
+      "count": 1874
+    },
+    {
+      "genre": "Western",
+      "count": 1399
+    },
+    {
+      "genre": "Musical",
+      "count": 1054
+    },
+    {
+      "genre": "Film-Noir",
+      "count": 353
+    },
+    {
+      "genre": "IMAX",
+      "count": 195
+    }
+  ],
+  "timestamp_ranges": [
+    {
+      "table": "ratings.csv",
+      "min_timestamp": 789652009,
+      "max_timestamp": 1574327703,
+      "min_utc": "1995-01-09 11:46:49 UTC",
+      "max_utc": "2019-11-21 09:15:03 UTC"
+    },
+    {
+      "table": "tags.csv",
+      "min_timestamp": 1135429210,
+      "max_timestamp": 1574316696,
+      "min_utc": "2005-12-24 13:00:10 UTC",
+      "max_utc": "2019-11-21 06:11:36 UTC"
+    }
+  ],
+  "referential_integrity": {
+    "ratings.movieId not in movies.movieId": 0,
+    "tags.movieId not in movies.movieId": 0,
+    "links.movieId not in movies.movieId": 0,
+    "movies.movieId not in links.movieId": 0,
+    "genome-scores.movieId not in movies.movieId": 0,
+    "genome-scores.tagId not in genome-tags.tagId": 0
+  }
+}

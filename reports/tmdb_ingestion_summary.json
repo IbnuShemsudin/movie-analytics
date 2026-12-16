@@ -1,0 +1,16 @@
+{
+  "generated_at_utc": "2026-12-16 20:15:06 UTC",
+  "total_links_with_tmdb_id": 62316,
+  "credentials_configured": false,
+  "cached_only_mode": false,
+  "requested_new_fetches": 0,
+  "cache_hits_skipped": 0,
+  "fetched_ok": 0,
+  "fetched_404": 0,
+  "errors": 0,
+  "status": "skipped_no_credentials",
+  "valid_records_exported": 0,
+  "cached_not_found_count": 0,
+  "jsonl_path": "C:\\Users\\AMU\\Desktop\\New\\movie-analytics\\data\\raw\\tmdb\\tmdb_movies.jsonl",
+  "parquet_path": null
+}
